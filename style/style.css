@@ -1,0 +1,36 @@
+* {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 20px;
+}
+
+/* Global variables */
+:root {
+  --bg-light: white;
+  --text-dark: rgb(50, 50, 50);
+  --bg-dark: rgb(25, 25, 25);
+  --text-light: whitesmoke;
+  --bg-light-active: rgba(255, 255, 255, 0.5);
+  --bg-dark-active: rgba(25, 25, 25, 0.5);
+  --text-dark-active: rgba(50, 50, 50, 0.5);
+  --text-light-active: rgba(245, 245, 245, 0.5);
+  --border-dark-active: rgba(25, 25, 25, 0.2);
+  --border-light-active: rgba(255, 255, 255, 0.3);
+}
+
+.blocked *:not(.difficulty-btn) {
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+
+@media (max-width: 428px) and (max-width: 926px) {
+  .guesses {
+    flex-direction: column;
+    gap: 0px;
+  }
+
+  .results {
+    font-size: 0.7rem;
+    width: 400px;
+  }
+}
